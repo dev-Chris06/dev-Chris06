@@ -1,37 +1,62 @@
 # Christopher AHO GLELE
 
 Développeur full stack, avec un parcours en réseaux informatiques et en génie
-logiciel. Je conçois des sites et des applications web pour les entreprises, en
-veillant à la sécurité de ce que je construis.
+logiciel. Je conçois des sites et des applications web ou mobiles pour les
+entreprises, en veillant à la sécurité de ce que je construis.
+
+[Portfolio](https://dev-chris06.github.io) — les projets y sont présentés avec
+leur contexte, leurs captures et les décisions techniques.
 
 ## Projets
 
-**[Gestionnaire de mots de passe](https://github.com/dev-Chris06/password-manager)**
-Refonte en cours vers une architecture zero-knowledge : le chiffrement se fait
-dans le navigateur, le serveur ne voit jamais les secrets.
-Symfony 7.4, TypeScript, WebCrypto.
+**[Password Manager](https://github.com/dev-Chris06/password-manager)** ·
+[fiche](https://dev-chris06.github.io/projets/password-manager.html)
+Gestionnaire de mots de passe auto-hébergé en architecture zero-knowledge : le
+chiffrement se fait dans le navigateur ou l'extension, le serveur ne voit jamais
+les secrets. Double authentification obligatoire, sauvegardes chiffrées, plus de
+150 tests automatisés.
+Symfony 7.4, TypeScript, WebCrypto, MySQL.
 
-**[Gestion de clinique](https://github.com/dev-Chris06/Systeme_de_Gestion_de_Clinique)**
-Application de gestion de clinique : dossiers patients, consultations,
-prescriptions, rendez-vous et historique médical. Accès par rôle
-(administrateur, médecin, secrétaire), authentification JWT, stockage de
-documents et export PDF.
-React, Tailwind CSS, Node.js, Express, SQLite.
+**[Véhicules SaaS](https://github.com/dev-Chris06/vehicules-saas)** ·
+[fiche](https://dev-chris06.github.io/projets/vehicules-saas.html)
+Plateforme de location et de vente de véhicules pour les agences de Cotonou et
+d'Abomey-Calavi : parc, calendrier de disponibilité, demandes, contrats et états
+des lieux. Projet en cours, sans démo publique.
+Symfony 7.4, PostgreSQL, Twig, PHPUnit.
 
-**[Loady](https://github.com/DazBot13-boopt/dazdownloader)**
-Application Android qui télécharge en local les vidéos publiques de YouTube,
-TikTok, Instagram et d'autres plateformes, sans compte ni serveur. Projet
-d'équipe : nous développons ensemble l'application et son
-[site de présentation](https://loady-site.vercel.app).
-Flutter, Kotlin, Astro.
+**[Loady](https://github.com/DazBot13-boopt/dazdownloader)** ·
+[site](https://loady-site.vercel.app) ·
+[fiche](https://dev-chris06.github.io/projets/loady.html)
+Application Android qui télécharge en local les vidéos publiques de huit
+plateformes, sans compte ni serveur. Projet d'équipe : nous développons ensemble
+l'application et son site de présentation.
+Flutter, Kotlin, Astro, Tailwind CSS.
 
-**[DIGITECH](https://github.com/dev-Chris06/digitech-site)**
-Site d'une agence fictive, réalisé lors d'un projet tutoré où j'étais
-responsable technique. Bilingue français et anglais.
+**[Dépenses](https://github.com/dev-Chris06/expense-tracker-expo)** ·
+[APK](https://github.com/dev-Chris06/expense-tracker-expo/releases/latest) ·
+[fiche](https://dev-chris06.github.io/projets/expense-tracker.html)
+Application Android de suivi des dépenses et des budgets, entièrement hors
+ligne, avec catégories personnalisables, récurrences et sauvegardes locales.
+React Native, Expo, TypeScript, SQLite.
+
+**[DIGITECH](https://github.com/dev-Chris06/digitech-site)** ·
+[démo](https://digitechagence.netlify.app/) ·
+[fiche](https://dev-chris06.github.io/projets/digitech.html)
+Site bilingue d'une agence fictive, réalisé lors d'un projet tutoré où j'étais
+responsable technique, de la structure des pages à la mise en ligne.
 HTML, CSS, JavaScript.
 
-**[Bénin Tech Labs](https://github.com/dev-Chris06/site-entreprise)**
-Site vitrine de sept pages pour une entreprise fictive.
+**[Le Réconfort](https://github.com/dev-Chris06/le-reconfort)** ·
+[fiche](https://dev-chris06.github.io/projets/site-restaurant.html)
+Site vitrine d'un restaurant de cuisine béninoise : carte éditable depuis un
+fichier de données, galerie, horaires et formulaire de réservation sans serveur.
+HTML, CSS, JavaScript.
+
+**[Bénin Tech Labs](https://github.com/dev-Chris06/site-entreprise)** ·
+[démo](https://dev-chris06.github.io/site-entreprise/) ·
+[fiche](https://dev-chris06.github.io/projets/site-vitrine.html)
+Site vitrine de sept pages pour une entreprise de conseil IT fictive :
+navigation responsive, thème clair/sombre mémorisé et métadonnées SEO.
 HTML, CSS, JavaScript.
 
 ## Technologies
@@ -52,19 +77,18 @@ HTML, CSS, JavaScript.
   <tr>
     <td><img src="https://skillicons.dev/icons?i=symfony" height="24" alt=""> Symfony</td>
     <td><img src="https://skillicons.dev/icons?i=nodejs" height="24" alt=""> Node.js</td>
-    <td><img src="https://skillicons.dev/icons?i=express" height="24" alt=""> Express</td>
     <td><img src="https://skillicons.dev/icons?i=flutter" height="24" alt=""> Flutter</td>
+    <td><img src="https://skillicons.dev/icons?i=kotlin" height="24" alt=""> Kotlin</td>
   </tr>
   <tr>
-    <td><img src="https://skillicons.dev/icons?i=dart" height="24" alt=""> Dart</td>
-    <td><img src="https://skillicons.dev/icons?i=kotlin" height="24" alt=""> Kotlin</td>
     <td><img src="https://skillicons.dev/icons?i=mysql" height="24" alt=""> MySQL</td>
+    <td><img src="https://skillicons.dev/icons?i=postgres" height="24" alt=""> PostgreSQL</td>
     <td><img src="https://skillicons.dev/icons?i=sqlite" height="24" alt=""> SQLite</td>
+    <td><img src="https://skillicons.dev/icons?i=git" height="24" alt=""> Git</td>
   </tr>
   <tr>
     <td><img src="https://skillicons.dev/icons?i=python" height="24" alt=""> Python</td>
     <td><img src="https://skillicons.dev/icons?i=cpp" height="24" alt=""> C++</td>
-    <td><img src="https://skillicons.dev/icons?i=git" height="24" alt=""> Git</td>
   </tr>
 </table>
 
